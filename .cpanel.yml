@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/chinasty/public_html/
+    - /bin/cp -R admin api app assets config docs install storage uploads .htaccess favicon.ico index.php site.webmanifest tailwind.config.js $DEPLOYPATH
